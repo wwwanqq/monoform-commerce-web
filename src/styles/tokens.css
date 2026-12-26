@@ -1,0 +1,18 @@
+:root {
+  --bg-canvas: #FAFAF8;
+  --bg-surface: #F3F3F1;
+  --text-primary: #191919;
+  --text-secondary: #737373;
+  --border-hairline: #E8E8E5;
+  --accent-brand: #304236;
+  --accent-brand-hover: #243329;
+  --accent-brand-soft: #EEF2EF;
+  --max-width-editorial: 1440px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --motion-fast: 180ms;
+  --motion-base: 220ms;
+  --motion-drawer: 260ms;
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+}
